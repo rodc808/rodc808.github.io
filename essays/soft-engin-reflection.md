@@ -11,7 +11,7 @@ labels:
   - ESLint
 ---
 
-<img width="300px" class="rounded float-start pe-4" src="https://images.credly.com/images/e6eebd0c-6a17-4c06-b172-02ca9f6beb06/eslint.png">
+<img width="300px" class="rounded float-start pe-4" src="https://i.insider.com/601441dd6dfbe10018e00c25?width=700">
 <h2 style="color: blue;">Introduction</h2>
 <p>When I first started this course, I assumed that software engineering had to do with everything about building web and desktop applications. However, while building these web applications was a big part of ICS 314, this class was more about building maintainable and reliable software, as well as team building. From this course, I learned how software is planned, organized, developed, and maintained. Three topics that shaped my understanding are Development Environments, Design Patterns, and Agile Project Development.</p>
 
