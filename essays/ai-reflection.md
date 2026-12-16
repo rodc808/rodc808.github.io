@@ -11,7 +11,7 @@ labels:
   - Student Learning
 ---
 
-<img width="300px" class="rounded float-start pe-4" src="https://images.credly.com/images/e6eebd0c-6a17-4c06-b172-02ca9f6beb06/eslint.png">
+<img width="300px" class="rounded float-start pe-4" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjVo7teRFOclKZy_J33ZC1i2iFgO2BgSDJ7DIq6_Z-bbqvYvAz1eVMpCAk&s=10">
 <h2 style="color: blue;">I. Introduction</h2>
 The role of AI in education and software engineering is complicated. In one way, it's a powerful learning tool. In another, it's an obstacle that prevents long-term skill development. Throughout ICS 314, I used AI tools such as Claude, Gemini, and GitHub Copilot. I used these AI tools to assist me with coding, debugging, and explaining difficult topics to me to a degree that I understand. As the course went on, there was more and more work to do, leading me to rely a little bit more on them. Every assignment helped me complete assignments more easily and prevented mistakes. However, the amount I was using it made me wonder if I was actually learning or was I relying on it too much.
 
