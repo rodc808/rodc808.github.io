@@ -7,6 +7,7 @@ date: 2026-12-16
 published: true
 labels:
   - Web Development
+  - Project
   - Group Management
 summary: "Maintaining a Minecraft Server with me, my friends, and anyone who's invited to join."
 ---
