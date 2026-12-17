@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: https://ebicsa.vercel.app/ebicsa-logo-on-dark.svg
+image: "img/ebicsa/ebicsa.png"
 title: "EBICSA — Even Better ICS Advising"
 date: 2026-12-16
 published: true
