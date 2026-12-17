@@ -4,7 +4,7 @@ type: project
 image: https://ebicsa.vercel.app/ebicsa-logo-on-dark.svg
 title: "EBICSA — Even Better ICS Advising"
 date: 2026-12-16
-published: false
+published: true
 labels:
   - Web Development
   - Group Management
